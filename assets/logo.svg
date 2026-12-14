@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Cloud Native Sweden">
-  <defs>
-    <clipPath id="h">
-      <polygon points="50,4 85.96,21.32 94.85,60.24 69.96,91.45 30.04,91.45 5.15,60.24 14.04,21.32"/>
-    </clipPath>
-  </defs>
-  <polygon points="50,4 85.96,21.32 94.85,60.24 69.96,91.45 30.04,91.45 5.15,60.24 14.04,21.32" fill="#005293" stroke="#005293" stroke-width="6" stroke-linejoin="round"/>
-  <g clip-path="url(#h)" fill="#FECC02">
-    <rect x="31" y="0" width="13" height="100"/>
-    <rect x="0" y="43.5" width="100" height="13"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Cloud Native Sweden"><rect width="100" height="100" rx="24" fill="#006aa7"/><path d="M65.4 17.0L57.2 53.1L51.6 50.8L40.3 52.5L34.6 66.1L38.5 83.0" fill="none" stroke="#fecc02" stroke-width="3.4" stroke-linejoin="round" opacity="0.75"/><g fill="#fecc02"><circle cx="65.4" cy="17.0" r="6.6"/><circle cx="51.6" cy="50.8" r="6.6"/><circle cx="40.3" cy="52.5" r="6.6"/><circle cx="57.2" cy="53.1" r="6.6"/><circle cx="34.6" cy="66.1" r="6.6"/><circle cx="38.5" cy="83.0" r="6.6"/></g></svg>

@@ -4,12 +4,17 @@ The site at <https://cloudnativesweden.org>. It lists every cloud native communi
 
 The site is plain HTML and CSS with no build step. GitHub Pages serves the `main` branch as it is.
 
-## Add or fix a community
+## Fix a link or a description
 
-1. Open `index.html`.
-2. Copy one `<article class="card">` block in the Communities section, or one `<a>` row in the "Around Sweden" list.
-3. Change the city, name, description and links.
-4. Open a pull request.
+Edit `index.html` and open a pull request. Each city is one `<li class="place">` block in the Communities section, ordered north to south.
+
+## Add a city
+
+1. Add a `<li class="place" id="your-city">` block to `index.html`, in latitude order.
+2. Add the city to `CITIES` in `tools/map.py`, with the same id, and to `ROUTE` if the dashed line should pass through it.
+3. Run `python3 tools/map.py`. It redraws the map inside `index.html` and the logo in `assets/logo.svg`.
+4. Update the city count in the hero.
+5. Open a pull request.
 
 Please list only groups that have held an event in the last 12 months.
 
@@ -23,10 +28,11 @@ Then open <http://localhost:8000>.
 
 ## Files
 
-- `index.html` holds all the content.
+- `index.html` holds all the content, including the generated map.
 - `assets/styles.css` holds the styles.
-- `assets/logo.svg` is the logo and favicon.
-- `assets/fonts/` holds self-hosted Space Grotesk, Manrope and JetBrains Mono (SIL Open Font License).
+- `assets/logo.svg` is the logo and favicon. It is generated from the city positions.
+- `assets/fonts/` holds self-hosted Familjen Grotesk (SIL Open Font License).
+- `tools/map.py` draws the dot map and the logo. `tools/sweden.json` is the outline of Sweden from Natural Earth (public domain).
 - `CNAME` sets the custom domain for GitHub Pages.
 
 ## Notes
