@@ -12,7 +12,7 @@ Edit `index.html` and open a pull request. Each city is one `<li class="place">`
 
 1. Add a `<li class="place" id="your-city">` block to `index.html`, in latitude order.
 2. Add the city to `CITIES` in `tools/map.py`, with the same id, and to `ROUTE` if the dashed line should pass through it.
-3. Run `python3 tools/map.py`. It redraws the map inside `index.html` and the logo in `assets/logo.svg`.
+3. Run `python3 tools/map.py`. It redraws the map inside `index.html`.
 4. Update the city count in the hero.
 5. Open a pull request.
 
@@ -30,9 +30,9 @@ Then open <http://localhost:8000>.
 
 - `index.html` holds all the content, including the generated map.
 - `assets/styles.css` holds the styles.
-- `assets/logo.svg` is the logo and favicon. It is generated from the city positions.
+- `assets/logo.svg` is the logo and favicon. `assets/logo-512.png` and `assets/apple-touch-icon.png` are PNG copies of it.
 - `assets/fonts/` holds self-hosted Familjen Grotesk (SIL Open Font License).
-- `tools/map.py` draws the dot map and the logo. `tools/sweden.json` is the outline of Sweden from Natural Earth (public domain).
+- `tools/map.py` draws the dot map. `tools/sweden.json` is the outline of Sweden from Natural Earth (public domain).
 - `CNAME` sets the custom domain for GitHub Pages.
 
 ## Notes

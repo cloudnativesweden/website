@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Draw the dot map of Sweden and the logo from the city list below.
+"""Draw the dot map of Sweden from the city list below.
 
 Run `python3 tools/map.py` after changing CITIES. It rewrites the map between
-the `<!-- map:start -->` and `<!-- map:end -->` markers in index.html, and
-writes assets/logo.svg.
+the `<!-- map:start -->` and `<!-- map:end -->` markers in index.html.
 """
 import json
 import math
@@ -89,24 +88,6 @@ def build_map():
     )
 
 
-def build_logo():
-    pts = {cid: project(lon, lat) for cid, _, lat, lon, _ in CITIES}
-    xs = [p[0] for p in pts.values()]
-    ys = [p[1] for p in pts.values()]
-    k = 66 / (max(ys) - min(ys))
-    off_x = 50 - k * (min(xs) + max(xs)) / 2
-    off_y = 50 - k * (min(ys) + max(ys)) / 2
-    at = {c: (k * x + off_x, k * y + off_y) for c, (x, y) in pts.items()}
-    route = "M" + "L".join(f"{at[c][0]:.1f} {at[c][1]:.1f}" for c in ROUTE)
-    nodes = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="6.6"/>' for x, y in at.values())
-    return (
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Cloud Native Sweden">'
-        '<rect width="100" height="100" rx="24" fill="#006aa7"/>'
-        f'<path d="{route}" fill="none" stroke="#fecc02" stroke-width="3.4" stroke-linejoin="round" opacity="0.75"/>'
-        f'<g fill="#fecc02">{nodes}</g></svg>\n'
-    )
-
-
 def main():
     page = ROOT / "index.html"
     html = page.read_text()
@@ -115,7 +96,6 @@ def main():
     if n != 1:
         raise SystemExit("index.html must contain exactly one map:start / map:end block")
     page.write_text(html)
-    (ROOT / "assets/logo.svg").write_text(build_logo())
 
 
 if __name__ == "__main__":
