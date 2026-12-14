@@ -4,7 +4,7 @@
 
 The source for <https://cloudnativesweden.org>, a page that lists the cloud native meetup groups in Sweden.
 
-The site is hand-written HTML and CSS. There is no build step. GitHub Pages serves the `main` branch.
+The site is hand-written HTML and CSS, with a few lines of script for the light and dark switch. There is no build step. GitHub Pages serves the `main` branch.
 
 ## Change the page
 

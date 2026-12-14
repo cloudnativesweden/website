@@ -3,20 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
   <title>Page not found · Cloud Native Sweden</title>
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-<header>
-  <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="36" height="36">Cloud Native Sweden</a>
-</header>
-<main>
-  <section>
+<header class="flag">
+  <div class="grid">
+    <a class="brand" href="/"><img src="/assets/logo.svg" alt="Cloud Native Sweden" width="64" height="64"></a>
+    <div class="bar"></div>
     <h1>Page not found</h1>
-    <p>This page does not exist. The list of groups is on the <a href="/">front page</a>.</p>
-  </section>
-</main>
+    <nav>
+      <div class="links">
+        <a href="/">Back to the list of groups</a>
+      </div>
+    </nav>
+    <div class="intro">
+      <p>This page does not exist.</p>
+    </div>
+  </div>
+</header>
 </body>
 </html>
