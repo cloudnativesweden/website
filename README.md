@@ -1,4 +1,6 @@
-# cloudnativesweden.org
+<img src="assets/logo.svg" alt="Cloud Native Sweden logo" width="96">
+
+# Cloud Native Sweden website
 
 The site at <https://cloudnativesweden.org>. It lists every cloud native community in Sweden and points to the shared Cloud Native Nordics Slack.
 
@@ -30,7 +32,7 @@ Then open <http://localhost:8000>.
 
 - `index.html` holds all the content, including the generated map.
 - `assets/styles.css` holds the styles.
-- `assets/logo.svg` is the logo and favicon. `assets/logo-512.png` and `assets/apple-touch-icon.png` are PNG copies of it.
+- `assets/logo.svg` is the logo and favicon. `assets/logo-512.png` and `assets/apple-touch-icon.png` are PNG copies of it. `assets/logo-square.png` is the square version used as the GitHub org picture.
 - `assets/fonts/` holds self-hosted Familjen Grotesk (SIL Open Font License).
 - `tools/map.py` draws the dot map. `tools/sweden.json` is the outline of Sweden from Natural Earth (public domain).
 - `CNAME` sets the custom domain for GitHub Pages.
