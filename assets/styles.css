@@ -78,14 +78,21 @@ nav::before { content: ""; position: absolute; inset: 0 -100vw; background: var(
 nav > * { position: relative; }
 nav .links { grid-column: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 4px clamp(14px, 2.4vw, 30px); padding: 8px 0 8px var(--gap); }
 nav a { text-decoration: none; }
-nav a:hover { text-decoration: underline; text-decoration-color: var(--navy); }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--navy); }
 nav button { margin-left: auto; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .map { grid-area: 3 / 1; align-self: center; width: min(100%, 210px); padding-block: 28px; }
 .land { fill: rgb(255 255 255 / 0.22); }
 .city circle { fill: var(--yellow); }
 .city text { fill: #fff; font-size: 12.5px; font-weight: 700; paint-order: stroke; stroke: var(--blue); stroke-width: 3px; stroke-linejoin: round; }
+.city a { text-decoration: none; }
+.city a:hover text { text-decoration: underline; }
 .intro { grid-area: 3 / 3; align-self: center; max-width: 31em; padding: clamp(28px, 4vw, 52px) 0 clamp(36px, 5vw, 64px) var(--gap); font-size: clamp(19px, 1.9vw, 23px); line-height: 1.5; }
 .intro p:last-child { margin: 0; }
+#next { margin-top: 28px; }
+#next h2 { margin: 0 0 6px; font-size: inherit; letter-spacing: 0; }
+#next ul { margin-bottom: 8px; padding: 0; list-style: none; }
+#next li { padding: 0; }
+#next time { margin-right: 6px; font-weight: 700; }
 .intro a:hover { text-decoration-color: var(--yellow); }
 
 /* sections */
@@ -100,6 +107,9 @@ h2 + div { grid-column: 3; padding-left: var(--gap); }
 .rows dd > a:first-child { font-size: 22px; line-height: 1.3; }
 .more { margin-left: 14px; font-size: 17px; }
 .more a { margin-right: 12px; white-space: nowrap; }
+.rows > div:not([hidden]) { display: contents; }
+.rows[hidden] { display: none; }
+.after { margin-top: 20px; }
 .note { display: block; color: var(--muted); font-size: 17px; }
 
 ul { margin: 0; padding-left: 1.1em; }

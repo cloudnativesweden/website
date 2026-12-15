@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events · Cloud Native Sweden</title>
+  <meta name="description" content="Upcoming cloud native meetups in Sweden, and conferences in the Nordics and Europe.">
+  <link rel="canonical" href="https://cloudnativesweden.org/events.html">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#006aa7">
+  <meta property="og:title" content="Events · Cloud Native Sweden">
+  <meta property="og:description" content="Upcoming cloud native meetups in Sweden, and conferences in the Nordics and Europe.">
+  <meta property="og:url" content="https://cloudnativesweden.org/events.html">
+  <meta property="og:image" content="https://cloudnativesweden.org/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<header class="flag">
+  <div class="grid">
+    <a class="brand" href="/"><img src="/assets/logo.svg" alt="Cloud Native Sweden" width="64" height="64"></a>
+    <div class="bar"></div>
+    <h1>Events</h1>
+    <nav>
+      <div class="links">
+        <a href="/#groups">Groups</a>
+        <a href="/events.html" aria-current="page">Events</a>
+        <a href="/#slack">Slack</a>
+        <a href="/#involved">Get involved</a>
+        <button id="theme" type="button">Dark mode</button>
+      </div>
+    </nav>
+    <div class="intro">
+      <p>Upcoming meetups from the groups in Sweden, and conferences within reach. Sign up on each event's own page.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="meetups">
+    <h2>Meetups</h2>
+    <div>
+      <p>These are the dates we know of. New meetups are announced on <a href="/#groups">each group's page</a>.</p>
+      <dl class="rows events">
+        <div data-until="2027-01-21">
+          <dt><time datetime="2027-01-21">21 January</time></dt>
+          <dd><a href="https://ocgroups.dev/cncf/group/cncf-stockholm/event/3bhhhxp">Cloud Native Stockholm: Observability in AI</a><span class="note">17:30–21:00, Generator Stockholm</span></dd>
+        </div>
+        <div data-until="2027-01-21">
+          <dt><time datetime="2027-01-21">21 January</time></dt>
+          <dd><a href="https://ocgroups.dev/cncf/group/goteborg/event/x6wdkgr">Cloud Native Göteborg: Developer experience</a><span class="note">17:30–21:00, Webdoc Sverige, Göteborg</span></dd>
+        </div>
+        <div data-until="2027-02-18">
+          <dt><time datetime="2027-02-18">18 February</time></dt>
+          <dd><a href="https://ocgroups.dev/cncf/group/cncf-stockholm/event/y3px4wy">Cloud Native Stockholm: AI inference on Kubernetes</a><span class="note">17:30–21:00, Generator Stockholm</span></dd>
+        </div>
+      </dl>
+      <p hidden>No meetups are listed right now.</p>
+    </div>
+  </section>
+
+  <section id="conferences">
+    <h2>Conferences</h2>
+    <div>
+      <dl class="rows events">
+        <div data-until="2027-03-18">
+          <dt>15–18 March</dt>
+          <dd><a href="https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/">KubeCon + CloudNativeCon Europe</a><span class="note">Barcelona</span></dd>
+        </div>
+        <div data-until="2027-04-07">
+          <dt><time datetime="2027-04-07">7 April</time></dt>
+          <dd><a href="https://www.conoa.se/cloud-native-container-day/">Cloud Native &amp; Container Day</a><span class="note">Stockholm</span></dd>
+        </div>
+        <div data-until="2027-04-20">
+          <dt>19–20 April</dt>
+          <dd><a href="https://foss-north.se/">foss-north</a><span class="note">Göteborg</span></dd>
+        </div>
+        <div data-until="2027-05-19">
+          <dt><time datetime="2027-05-19">19 May</time></dt>
+          <dd><a href="https://cloudnativefinland.org/kcd-helsinki-2027/">KCD Helsinki</a><span class="note">Espoo, Finland</span></dd>
+        </div>
+      </dl>
+      <p hidden>No conferences are listed right now.</p>
+      <p class="after">For dates in Norway and Denmark, see <a href="https://2026.cloudnativedays.no/">Cloud Native Days Norway</a> and <a href="https://cloudnativedenmark.dk/">Cloud Native Denmark</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <p>Elsewhere in the Nordics: <a href="https://cloudnativenordics.com/">Cloud Native Nordics</a>, <a href="https://cloudnativedenmark.dk/">Denmark</a>, <a href="https://cloudnativenorway.org/">Norway</a>, <a href="https://cloudnativefinland.org/">Finland</a>. Cloud Native Nordics is on <a href="https://www.linkedin.com/company/cloud-native-nordics/">LinkedIn</a>, <a href="https://www.youtube.com/@CloudNativeNordics">YouTube</a> and <a href="https://github.com/cloud-native-nordics">GitHub</a>.</p>
+    <p>Volunteers maintain this page. It is not affiliated with or endorsed by the CNCF or the Linux Foundation. CNCF community groups follow the <a href="https://www.cncf.io/conduct/">CNCF Code of Conduct</a>.</p>
+    <p>To add an event or fix a link, open a pull request on <a href="https://github.com/cloudnativesweden/website">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="/assets/site.js"></script>
+</body>
+</html>
